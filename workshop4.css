@@ -1,0 +1,38 @@
+div {
+  height: min(42vh, 340px);
+}
+.card-list {
+  min-height: 100%;
+  color: rgb(23, 32, 51);
+  background: rgb(246, 247, 251);
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  box-sizing: border-box;
+  display: flex;
+  gap: 12px;
+}
+.card {
+  flex: 1 1 180px;
+  min-height: 160px;
+  padding: 20px;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(217, 224, 234);
+  border-radius: 8px;
+}
+.sub_card {
+  margin: 0px 0px 12px;
+  color: rgb(15, 118, 110);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+h3 {
+  margin: 0px 0px 8px;
+  font-size: 18px;
+}
+
+p {
+  margin: 0px;
+  color: rgb(100, 116, 139);
+  line-height: 1.5;
+}
